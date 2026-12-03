@@ -170,6 +170,12 @@
     section.append(contentsLink(), el('p', 'kicker', `${String(index + 1).padStart(2, '0')} / ${book.title}`), heading(item.heading));
     item.text.split(/\n\s*\n|\n/).filter(text => text.trim()).forEach(text => section.append(el('p', 'page-text', text)));
     if (item.bookLink) section.append(crossBookLink(item.bookLink));
+    // `link` points outside the site, e.g. { url: "https://joinpatch.org/impact-report", text: "Read the impact report" }.
+    if (item.link) {
+      const external = el('a', 'book-crosslink', `${item.link.text} ↗`);
+      external.href = item.link.url; external.target = '_blank'; external.rel = 'noopener';
+      section.append(el('br'), external);
+    }
     section.append(el('span', 'page-number', String(index * 2 + 1).padStart(2, '0')));
     return section;
   }

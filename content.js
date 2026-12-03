@@ -29,31 +29,35 @@ window.SHELF_CONTENT = {
           "text": "House Manager, since October 2026\n\nThe Green Room is a residential fellowship in Delvin, Co. Westmeath, that brings together talented builders, thinkers and writers to work on projects, start companies and think deeply about philosophy and ideas. I run the house day to day, look after the fellows and their requests, and keep the residency running smoothly. Alongside the role, I'm developing my own projects, including freshwater monitoring through my beVisioneers fellowship.",
           "photos": [
             {
-              "description": "the Green Room house",
+              "description": "The Green Room house in Delvin",
               "src": "",
-              "alt": "the Green Room house",
-              "caption": "the Green Room house"
+              "alt": "The Green Room house in Delvin",
+              "caption": "The Green Room house in Delvin"
             }
           ]
         },
         {
           "id": "patch-1",
           "heading": "Patch",
-          "text": "I first came to Patch as a member of the 2023 summer accelerator. I later came back as Programme Manager and then became Platform Director. I ran the summer accelerator, the grants programme and Young Builders Week, and managed partnerships with Stripe, OpenAI, Rethink Ireland and NDRC worth over €800,000, covering supporter reporting, donor events and contract renegotiations.\n\nI also negotiated a new partnership with OpenAI, and led the campaign to bring Patch to Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.",
+          "text": "I first came to Patch as a member of the 2023 summer accelerator. I later came back as Programme Manager and then became Platform Director. I ran the summer accelerator, the grants programme and Young Builders Week, and managed partnerships with Stripe, OpenAI, Rethink Ireland and NDRC worth over €800,000, covering supporter reporting, donor events and contract renegotiations.\n\nI also negotiated a new partnership with OpenAI, and led the campaign to bring Patch to Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.\n\nI also created Patch's first impact report, covering 2019 to 2025. Patch now has over 200 alumni, and one in four of them have founded a community, social enterprise or company. Alumni have launched 34 startups and raised around €90 million.",
           "photos": [
             {
-              "description": "Patch team or cohort",
-              "src": "",
-              "alt": "Patch team or cohort",
-              "caption": "Patch team or cohort"
+              "description": "The 2025 cohort at demo day",
+              "src": "assets/photos/patch-cohort-2025.jpg",
+              "alt": "The 2025 Patch cohort cheering together at Dogpatch Labs",
+              "caption": "The 2025 cohort at demo day"
             },
             {
-              "description": "Dogpatch Labs",
-              "src": "",
-              "alt": "Dogpatch Labs",
-              "caption": "Dogpatch Labs"
+              "description": "Demo day at Dogpatch Labs",
+              "src": "assets/photos/dogpatch-demo-day.jpg",
+              "alt": "Lucy and a friend in front of a blue, white and orange balloon arch at Dogpatch Labs",
+              "caption": "Demo day at Dogpatch Labs"
             }
-          ]
+          ],
+          "link": {
+            "url": "https://joinpatch.org/impact-report",
+            "text": "Read the Patch impact report"
+          }
         },
         {
           "id": "record-recruitment-2",
@@ -61,10 +65,10 @@ window.SHELF_CONTENT = {
           "text": "Applications grew from 150 to 300 in my first recruitment cycle, and to 425 in my second, in 2026, our biggest year ever. We worked hard to make the cohort more balanced by gender and to reach young people all over the country, not just Dublin. 40% of applicants were women, and we got an application from every county!",
           "photos": [
             {
-              "description": "the 2026 cohort",
+              "description": "The 2026 cohort on their first day",
               "src": "",
-              "alt": "the 2026 cohort",
-              "caption": "the 2026 cohort"
+              "alt": "The 2026 cohort on their first day",
+              "caption": "The 2026 cohort on their first day"
             }
           ]
         },
@@ -74,16 +78,16 @@ window.SHELF_CONTENT = {
           "text": "I started and ran Young Builders Week with OpenAI, the first programme of its kind they ran. We brought 24 secondary school students, aged 16 and 17, to Dogpatch Labs for a week to build cool things with AI on their own projects. It was amazing to see how far they pushed what they could make, and how much they learned, in just five days.",
           "photos": [
             {
-              "description": "students building",
+              "description": "Students building at Young Builders Week",
               "src": "",
-              "alt": "students building",
-              "caption": "students building"
+              "alt": "Students building at Young Builders Week",
+              "caption": "Students building at Young Builders Week"
             },
             {
-              "description": "final demos",
+              "description": "Final demos on the last day",
               "src": "",
-              "alt": "final demos",
-              "caption": "final demos"
+              "alt": "Final demos on the last day",
+              "caption": "Final demos on the last day"
             }
           ]
         },
@@ -93,10 +97,10 @@ window.SHELF_CONTENT = {
           "text": "Operations Associate\n\nHBAN is Ireland's business angel network. I ran high-profile investor events, where every detail had to be right, and handled day-to-day operations like newsletters, administration and data management. I did initial screening and deck reviews for pitches going to angel investors, and worked with the other HBAN hubs across Ireland to coordinate events and investments.",
           "photos": [
             {
-              "description": "HBAN event",
+              "description": "At an HBAN investor event",
               "src": "",
-              "alt": "HBAN event",
-              "caption": "HBAN event"
+              "alt": "At an HBAN investor event",
+              "caption": "At an HBAN investor event"
             }
           ]
         },
@@ -106,10 +110,10 @@ window.SHELF_CONTENT = {
           "text": "Technical Analyst\n\nI used SQL, data analysis and process automation to manage aircraft maintenance and lease records, and worked out ways to improve the team's processes. I also reported on the ongoing locations of Russian aircraft.",
           "photos": [
             {
-              "description": "BBAM",
-              "src": "",
-              "alt": "BBAM",
-              "caption": "BBAM"
+              "description": "In the hangar",
+              "src": "assets/photos/aircraft-hangar.jpg",
+              "alt": "Lucy in a hi-vis vest in an aircraft maintenance hangar, next to an Airbus with its cargo door open",
+              "caption": "In the hangar"
             }
           ]
         }
@@ -131,10 +135,10 @@ window.SHELF_CONTENT = {
           "text": "I studied Mechanical Engineering at Trinity College Dublin and graduated in 2023 with an MAI, an integrated master's. Alongside my degree, I did a Level 7 Certificate in Innovation and Entrepreneurship at Trinity Business School.",
           "photos": [
             {
-              "description": "Trinity College Dublin",
+              "description": "Graduation day at Trinity",
               "src": "",
-              "alt": "Trinity College Dublin",
-              "caption": "Trinity College Dublin"
+              "alt": "Graduation day at Trinity",
+              "caption": "Graduation day at Trinity"
             }
           ]
         },
@@ -144,16 +148,16 @@ window.SHELF_CONTENT = {
           "text": "I was Team Captain of Formula Trinity for two years, and led the team to build the university's first ever race car. It's where I met my best friends. We had a great time, learned so much, and built something really cool.",
           "photos": [
             {
-              "description": "the first car",
-              "src": "",
-              "alt": "the first car",
-              "caption": "the first car"
+              "description": "The first car at Silverstone",
+              "src": "assets/photos/formula-trinity-first-car.jpg",
+              "alt": "The Formula Trinity team gathered around their first car with an Irish flag at Silverstone",
+              "caption": "The first car at Silverstone"
             },
             {
-              "description": "the team",
-              "src": "",
-              "alt": "the team",
-              "caption": "the team"
+              "description": "The team on the track",
+              "src": "assets/photos/formula-trinity-silverstone.jpg",
+              "alt": "The Formula Trinity team posing with the car on the track at Silverstone",
+              "caption": "The team on the track"
             }
           ]
         },
@@ -163,10 +167,10 @@ window.SHELF_CONTENT = {
           "text": "The Aston Martin Diversity and Inclusion Award, the Best Real-World AI Award and Best Newcomer.",
           "photos": [
             {
-              "description": "awards",
-              "src": "",
-              "alt": "awards",
-              "caption": "awards"
+              "description": "With Aston Martin at Silverstone",
+              "src": "assets/photos/formula-trinity-aston-martin.jpg",
+              "alt": "The Formula Trinity team in the Aston Martin building at Silverstone, between a Formula One car and a classic Aston Martin",
+              "caption": "With Aston Martin at Silverstone"
             }
           ]
         },
@@ -176,16 +180,16 @@ window.SHELF_CONTENT = {
           "text": "I started out as Chassis Lead, then moved into running the team. I did a bit of everything: bringing in the sponsorship that funded the build and a trip to Silverstone, starting our marketing, and keeping things moving. Our social media grew to over 20,000 followers and millions of views across platforms. For the second car, I was COO.",
           "photos": [
             {
-              "description": "working on the chassis",
+              "description": "Working on the chassis in the workshop",
               "src": "",
-              "alt": "working on the chassis",
-              "caption": "working on the chassis"
+              "alt": "Working on the chassis in the workshop",
+              "caption": "Working on the chassis in the workshop"
             },
             {
-              "description": "sponsors or launch event",
+              "description": "A sponsor or launch event",
               "src": "",
-              "alt": "sponsors or launch event",
-              "caption": "sponsors or launch event"
+              "alt": "A sponsor or launch event",
+              "caption": "A sponsor or launch event"
             }
           ]
         },
@@ -195,10 +199,16 @@ window.SHELF_CONTENT = {
           "text": "It was a formative experience, and it made me completely sure that I just want to build cool stuff.",
           "photos": [
             {
-              "description": "race day",
-              "src": "",
-              "alt": "race day",
-              "caption": "race day"
+              "description": "Race day at Silverstone, 2023",
+              "src": "assets/photos/formula-trinity-race-day.jpg",
+              "alt": "Lucy sitting in the Formula Trinity car, number 102, in the Silverstone pit lane with two teammates",
+              "caption": "Race day at Silverstone, 2023"
+            },
+            {
+              "description": "Visiting Red Bull Racing",
+              "src": "assets/photos/red-bull-racing.jpg",
+              "alt": "Lucy in a Red Bull Racing suit in front of a row of Red Bull Formula One cars",
+              "caption": "Visiting Red Bull Racing"
             }
           ]
         },
@@ -208,10 +218,10 @@ window.SHELF_CONTENT = {
           "text": "I designed cycling gloves with haptic feedback that tell the rider when to turn left or right. They won the TFI Smart Travel Innovation Design Award.",
           "photos": [
             {
-              "description": "the gloves",
+              "description": "The smart cycling gloves",
               "src": "",
-              "alt": "the gloves",
-              "caption": "the gloves"
+              "alt": "The smart cycling gloves",
+              "caption": "The smart cycling gloves"
             }
           ],
           "bookLink": {
@@ -233,13 +243,13 @@ window.SHELF_CONTENT = {
         {
           "id": "patch-1",
           "heading": "Patch",
-          "text": "Patch was the first community that really changed things for me, so after the 2023 accelerator, I came back to help build it for the next groups of young people. I led our push into Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.",
+          "text": "Patch was the first community that really changed things for me, so after the 2023 accelerator, I came back to help build it for the next groups of young people. I led our push into Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.\n\nPatch has grown from one summer programme into a whole set of programmes and alumni-led communities, like Hack Ireland, RoboWars and Demos Anon.",
           "photos": [
             {
-              "description": "Patch community event",
-              "src": "",
-              "alt": "Patch community event",
-              "caption": "Patch community event"
+              "description": "Patch",
+              "src": "assets/photos/patch-logo.jpg",
+              "alt": "The Patch logo",
+              "caption": "Patch"
             }
           ],
           "bookLink": {
@@ -253,16 +263,16 @@ window.SHELF_CONTENT = {
           "text": "I founded and ran Craicathon, Ireland's largest Irish-language tech event, with Katelyn Davis and Gavin Doyle during Seachtain na Gaeilge 2026. We planned for 30 to 50 people and got over 250 registrations, with about 140 on the day at Dogpatch Labs. I also built the website, craicathon.ie.",
           "photos": [
             {
-              "description": "Craicathon crowd",
-              "src": "",
-              "alt": "Craicathon crowd",
-              "caption": "Craicathon crowd"
+              "description": "Fáilte go Craicathon 2026",
+              "src": "assets/photos/craicathon.jpg",
+              "alt": "Lucy with Gavin Doyle and Katelyn Davis beside a chalkboard sign reading Fáilte go Craicathon 2026",
+              "caption": "Fáilte go Craicathon 2026"
             },
             {
-              "description": "winning teams",
+              "description": "The winning teams",
               "src": "",
-              "alt": "winning teams",
-              "caption": "winning teams"
+              "alt": "The winning teams",
+              "caption": "The winning teams"
             }
           ]
         },
@@ -272,10 +282,10 @@ window.SHELF_CONTENT = {
           "text": "I lead the Irish chapter of The Tech Bros, a community and accelerator for women in tech. [Add events once they've happened.]",
           "photos": [
             {
-              "description": "The Tech Bros event",
+              "description": "A Tech Bros Ireland event",
               "src": "",
-              "alt": "The Tech Bros event",
-              "caption": "The Tech Bros event"
+              "alt": "A Tech Bros Ireland event",
+              "caption": "A Tech Bros Ireland event"
             }
           ]
         },
@@ -285,10 +295,10 @@ window.SHELF_CONTENT = {
           "text": "I went to Demos Anon, Dublin's largest hacker meetup, for eight months, then organised it for about a year and a half.",
           "photos": [
             {
-              "description": "Demos Anon night",
+              "description": "A Demos Anon night",
               "src": "",
-              "alt": "Demos Anon night",
-              "caption": "Demos Anon night"
+              "alt": "A Demos Anon night",
+              "caption": "A Demos Anon night"
             }
           ]
         },
@@ -298,10 +308,10 @@ window.SHELF_CONTENT = {
           "text": "I took part in the Washington Ireland Programme in 2026, as part of the WIP Academy. My group wrote a policy report on how art is used in human rights advocacy, looking at examples from Palestine, South Africa, Chile, Colombia, South Sudan, Syria and Berlin. Our main recommendation was called Snáithe. I also worked on a tool to help young people buy homes, which became HomePath.",
           "photos": [
             {
-              "description": "Washington Ireland Programme group",
+              "description": "The Washington Ireland Programme group",
               "src": "",
-              "alt": "Washington Ireland Programme group",
-              "caption": "Washington Ireland Programme group"
+              "alt": "The Washington Ireland Programme group",
+              "caption": "The Washington Ireland Programme group"
             }
           ],
           "bookLink": {
@@ -315,10 +325,10 @@ window.SHELF_CONTENT = {
           "text": "I volunteer as a rescuer with Seal Rescue Ireland.",
           "photos": [
             {
-              "description": "seal rescue",
+              "description": "Out on a seal rescue",
               "src": "",
-              "alt": "seal rescue",
-              "caption": "seal rescue"
+              "alt": "Out on a seal rescue",
+              "caption": "Out on a seal rescue"
             }
           ]
         }
@@ -338,10 +348,10 @@ window.SHELF_CONTENT = {
           "text": "Disposable vapes are full of lithium batteries, and most of them end up in bins or on the street.",
           "photos": [
             {
-              "description": "discarded vapes",
-              "src": "",
-              "alt": "discarded vapes",
-              "caption": "discarded vapes"
+              "description": "Where most vapes end up",
+              "src": "assets/sketches/discarded-vapes.svg",
+              "alt": "Pencil sketch: disposable vapes thrown on the ground beside a bin",
+              "caption": "Where most vapes end up"
             }
           ]
         },
@@ -351,10 +361,10 @@ window.SHELF_CONTENT = {
           "text": "Most people want to recycle and act responsibly, but it's often hard to do. If it was really easy, they would. So Katelyn Davis and I set up VapeBox, a social enterprise that made vape recycling easy. I was co-founder and Product Lead from March to December 2023.",
           "photos": [
             {
-              "description": "the VapeBox",
-              "src": "",
-              "alt": "the VapeBox",
-              "caption": "the VapeBox"
+              "description": "A VapeBox at Electric Picnic",
+              "src": "assets/photos/vapebox-electric-picnic.jpg",
+              "alt": "A purple VapeBox collection box held up in front of a Be Mindful, Recycle sign",
+              "caption": "A VapeBox at Electric Picnic"
             }
           ]
         },
@@ -364,16 +374,16 @@ window.SHELF_CONTENT = {
           "text": "We placed collection points in bars and universities across Ireland and recycled thousands of vapes. VapeBox became an official partner of Electric Picnic, Ireland's largest festival, which was a highlight. We won the Enactus Ireland National Final and reached the top 16 at the Enactus World Cup, which Ireland hasn't often done.",
           "photos": [
             {
-              "description": "Electric Picnic",
-              "src": "",
-              "alt": "Electric Picnic",
-              "caption": "Electric Picnic"
+              "description": "Setting up at Electric Picnic",
+              "src": "assets/photos/vapebox-team.jpg",
+              "alt": "Lucy and Katelyn Davis in hi-vis vests carrying VapeBoxes across the Electric Picnic site",
+              "caption": "Setting up at Electric Picnic"
             },
             {
-              "description": "Enactus World Cup",
+              "description": "At the Enactus World Cup",
               "src": "",
-              "alt": "Enactus World Cup",
-              "caption": "Enactus World Cup"
+              "alt": "At the Enactus World Cup",
+              "caption": "At the Enactus World Cup"
             }
           ]
         },
@@ -383,10 +393,10 @@ window.SHELF_CONTENT = {
           "text": "I had a great time on this project and learned a huge amount.",
           "photos": [
             {
-              "description": "the VapeBox team",
+              "description": "The VapeBox team",
               "src": "",
-              "alt": "the VapeBox team",
-              "caption": "the VapeBox team"
+              "alt": "The VapeBox team",
+              "caption": "The VapeBox team"
             }
           ]
         }
@@ -406,10 +416,10 @@ window.SHELF_CONTENT = {
           "text": "I'm a Mercedes-Benz beVisioneers Fellow, chosen as one of the top 3 of 500 fellows to be mentored by Mercedes-Benz board members.",
           "photos": [
             {
-              "description": "beVisioneers",
+              "description": "At a beVisioneers event",
               "src": "",
-              "alt": "beVisioneers",
-              "caption": "beVisioneers"
+              "alt": "At a beVisioneers event",
+              "caption": "At a beVisioneers event"
             }
           ]
         },
@@ -419,12 +429,16 @@ window.SHELF_CONTENT = {
           "text": "I'm developing low-cost sensor and computer vision monitoring for Irish lakes and rivers, to track where pollution gets in. Sensors at the source work alongside maps and citizen science to follow where it goes. Pilot projects begin in three Irish national parks in winter 2026, and I'm talking to councils and sites around Westmeath, Meath and Dublin too.",
           "photos": [
             {
-              "description": "river or lake site",
-              "src": "",
-              "alt": "river or lake site",
-              "caption": "river or lake site"
+              "description": "A sensor at the source",
+              "src": "assets/sketches/river-sensor.svg",
+              "alt": "Pencil sketch: a small water sensor on a post beside a river",
+              "caption": "A sensor at the source"
             }
-          ]
+          ],
+          "bookLink": {
+            "book": "software-projects",
+            "text": "See the Segais app in Software Projects"
+          }
         },
         {
           "id": "flood-and-river-maps-3",
@@ -432,23 +446,23 @@ window.SHELF_CONTENT = {
           "text": "I'm building interactive maps and data visualisations of Irish rivers, showing river levels, flood risk and water quality using open data from the EPA, OPW and Met Éireann.",
           "photos": [
             {
-              "description": "screenshot of the map",
-              "src": "",
-              "alt": "screenshot of the map",
-              "caption": "screenshot of the map"
+              "description": "Mapping Irish rivers",
+              "src": "assets/sketches/river-map.svg",
+              "alt": "Pencil sketch: a folded map of a river with a location pin",
+              "caption": "Mapping Irish rivers"
             }
           ]
         },
         {
           "id": "european-citizens-initiative-for-water-4",
           "heading": "European Citizens' Initiative for Water",
-          "text": "I co-organised the European Citizens' Initiative for Water, campaigning for the EU to treat water cleanliness with the same priority as carbon emissions.",
+          "text": "I co-organised the European Citizens' Initiative for Water, campaigning for the EU to treat water cleanliness with the same priority as carbon emissions.\n\nI've also worked on research into people's relationship with water with FLOW (Future Lives with Oceans and Waters).",
           "photos": [
             {
-              "description": "European Citizens' Initiative for Water",
-              "src": "",
-              "alt": "European Citizens' Initiative for Water",
-              "caption": "European Citizens' Initiative for Water"
+              "description": "With FLOW",
+              "src": "assets/photos/flow.jpg",
+              "alt": "Lucy beside a FLOW banner reading Future Lives with Oceans and Waters",
+              "caption": "With FLOW"
             }
           ]
         }
@@ -463,15 +477,51 @@ window.SHELF_CONTENT = {
       "symbol": "⌘",
       "sections": [
         {
+          "id": "segais-0",
+          "heading": "Segais",
+          "text": "Segais is technology for nature. The first product is a virtual visitor centre for national parks. It follows visitors along the trail, not just at the car park, works offline from a QR code on existing signs, and needs no app download. It brings together history, wildlife, landscape and live updates in Irish and English.\n\nVisitors can log sightings with a photo, which builds a record that rangers can use, and report problems like litter or a dog off the lead. It also tests a research question: are visitors who understand the reason for a rule more likely to follow it?",
+          "photos": [
+            {
+              "description": "Segais: Technology for Nature",
+              "src": "assets/photos/segais-deck-1.jpg",
+              "alt": "The Segais title slide: Technology for Nature, with illustrated fish and the beVisioneers logo",
+              "caption": "Segais: Technology for Nature"
+            },
+            {
+              "description": "A virtual visitor centre",
+              "src": "assets/photos/segais-deck-5.jpg",
+              "alt": "A slide describing the Segais virtual visitor centre beside a phone showing the Wicklow Mountains National Park app",
+              "caption": "A virtual visitor centre"
+            }
+          ],
+          "bookLink": {
+            "book": "water-projects",
+            "text": "More on my water work in Water Projects"
+          }
+        },
+        {
+          "id": "neri-1",
+          "heading": "Neri",
+          "text": "Neri is an app for Catholic parishes, with the line \"More than Sunday\". Clubforce has made a huge difference to GAA clubs with admin, management, community engagement and fundraising, and Neri brings the same idea to the parish.\n\nEach parish gets its own customised app, with tools for parish admin and ways for parishioners to learn, get involved and feel closer to each other. I'm looking for parishes to partner with on a trial.",
+          "photos": [
+            {
+              "description": "Neri",
+              "src": "assets/photos/neri-deck-1.jpg",
+              "alt": "The Neri logo: a cream gothic church window with a Celtic knot on a deep red background",
+              "caption": "Neri"
+            }
+          ]
+        },
+        {
           "id": "a-period-tracker-for-after-loss-1",
           "heading": "A period tracker for after loss",
           "text": "A period tracker for people who have been through miscarriage or baby loss. Most tracking apps assume everyone is either trying to get pregnant or trying not to, and they can be painful to use after a loss. I'm building one that's gentler and made for this experience. I started by surveying people in support communities to understand what they actually need before building anything.",
           "photos": [
             {
-              "description": "app screens",
-              "src": "",
-              "alt": "app screens",
-              "caption": "app screens"
+              "description": "Early app sketches",
+              "src": "assets/sketches/phone-app.svg",
+              "alt": "Pencil sketch: two phone screens of a gentle tracking app",
+              "caption": "Early app sketches"
             }
           ]
         },
@@ -481,16 +531,16 @@ window.SHELF_CONTENT = {
           "text": "A housing guide for young people in Ireland, built with React and Vite. You find your way around by choosing from a row of coloured Georgian doors, and each door leads to different housing options, schemes and grants. It started as a project on the Washington Ireland Programme.\n\nI'm now expanding it to manage everything involved in buying a home in one place, such as mortgage approval, solicitors, surveys, deposits and deadlines, to make buying a home faster and less stressful for buyers and sellers.",
           "photos": [
             {
-              "description": "the Georgian doors",
-              "src": "",
-              "alt": "the Georgian doors",
-              "caption": "the Georgian doors"
+              "description": "The Georgian doors",
+              "src": "assets/sketches/georgian-doors.svg",
+              "alt": "Pencil sketch: a row of red, blue, yellow and green Georgian doors",
+              "caption": "The Georgian doors"
             },
             {
-              "description": "app screens",
+              "description": "HomePath app screens",
               "src": "",
-              "alt": "app screens",
-              "caption": "app screens"
+              "alt": "HomePath app screens",
+              "caption": "HomePath app screens"
             }
           ]
         },
@@ -500,10 +550,10 @@ window.SHELF_CONTENT = {
           "text": "An app where you look after a pet by walking. Your steps keep it [fed, happy, growing?], so the more you walk, the better it does.",
           "photos": [
             {
-              "description": "the pet",
-              "src": "",
-              "alt": "the pet",
-              "caption": "the pet"
+              "description": "The pet",
+              "src": "assets/sketches/walking-pet.svg",
+              "alt": "Pencil sketch: a little round pet surrounded by footprints",
+              "caption": "The pet"
             }
           ]
         },
@@ -513,10 +563,10 @@ window.SHELF_CONTENT = {
           "text": "Interactive maps and data visualisations of Irish rivers, built as part of my water work.",
           "photos": [
             {
-              "description": "screenshot of the map",
-              "src": "",
-              "alt": "screenshot of the map",
-              "caption": "screenshot of the map"
+              "description": "Mapping Irish rivers",
+              "src": "assets/sketches/river-map.svg",
+              "alt": "Pencil sketch: a folded map of a river with a location pin",
+              "caption": "Mapping Irish rivers"
             }
           ],
           "bookLink": {
@@ -540,10 +590,10 @@ window.SHELF_CONTENT = {
           "text": "I'm setting up a community space in Dublin where student teams, founders and makers can build hardware, alongside craft like glass, clay and textiles.",
           "photos": [
             {
-              "description": "workshop or space",
-              "src": "",
-              "alt": "workshop or space",
-              "caption": "workshop or space"
+              "description": "The kind of space I'm building",
+              "src": "assets/sketches/workshop.svg",
+              "alt": "Pencil sketch: a workbench and pegboard of tools in a shared workshop",
+              "caption": "The kind of space I'm building"
             }
           ]
         },
@@ -553,10 +603,10 @@ window.SHELF_CONTENT = {
           "text": "Low-cost sensors and computer vision for monitoring Irish lakes and rivers, built through my beVisioneers fellowship. Pilots begin in three Irish national parks in winter 2026.",
           "photos": [
             {
-              "description": "sensor prototype",
-              "src": "",
-              "alt": "sensor prototype",
-              "caption": "sensor prototype"
+              "description": "A sensor at the source",
+              "src": "assets/sketches/river-sensor.svg",
+              "alt": "Pencil sketch: a small water sensor on a post beside a river",
+              "caption": "A sensor at the source"
             }
           ],
           "bookLink": {
@@ -570,10 +620,10 @@ window.SHELF_CONTENT = {
           "text": "Cycling gloves with haptic feedback that tell the rider when to turn left or right. They won the TFI Smart Travel Innovation Design Award.",
           "photos": [
             {
-              "description": "the gloves",
+              "description": "The smart cycling gloves",
               "src": "",
-              "alt": "the gloves",
-              "caption": "the gloves"
+              "alt": "The smart cycling gloves",
+              "caption": "The smart cycling gloves"
             }
           ]
         },
@@ -583,10 +633,10 @@ window.SHELF_CONTENT = {
           "text": "With Formula Trinity, I helped build Trinity's first race car, starting as Chassis Lead.",
           "photos": [
             {
-              "description": "the car",
-              "src": "",
-              "alt": "the car",
-              "caption": "the car"
+              "description": "Trinity's first race car",
+              "src": "assets/photos/formula-trinity-first-car.jpg",
+              "alt": "The Formula Trinity team gathered around their first car with an Irish flag at Silverstone",
+              "caption": "Trinity's first race car"
             }
           ],
           "bookLink": {
@@ -608,19 +658,19 @@ window.SHELF_CONTENT = {
         {
           "id": "stained-glass-1",
           "heading": "Stained glass",
-          "text": "[Text to come]",
+          "text": "I make copper-foiled stained glass pieces, like Easter eggs, a hot air balloon and a watering can full of tulips.",
           "photos": [
             {
-              "description": "stained glass piece",
-              "src": "",
-              "alt": "stained glass piece",
-              "caption": "stained glass piece"
+              "description": "Stained glass Easter eggs",
+              "src": "assets/photos/stained-glass-eggs.jpg",
+              "alt": "Two stained glass Easter eggs in green, blue and yellow glass with copper foil edges",
+              "caption": "Stained glass Easter eggs"
             },
             {
-              "description": "stained glass piece",
-              "src": "",
-              "alt": "stained glass piece",
-              "caption": "stained glass piece"
+              "description": "A table full of glass",
+              "src": "assets/photos/glass-collection.jpg",
+              "alt": "A collection of stained and fused glass pieces, including a hot air balloon, a watering can of blue tulips and fused coasters",
+              "caption": "A table full of glass"
             }
           ]
         },
@@ -630,29 +680,41 @@ window.SHELF_CONTENT = {
           "text": "I've started fusing glass, using a friend's kiln, so every firing is a bit of a gamble.",
           "photos": [
             {
-              "description": "fused glass",
-              "src": "",
-              "alt": "fused glass",
-              "caption": "fused glass"
+              "description": "A sunset with sailing boats, before firing",
+              "src": "assets/photos/fused-glass-sailing.jpg",
+              "alt": "Pieces of coloured glass arranged into a sunset with sailing boats, ready for the kiln",
+              "caption": "A sunset with sailing boats, before firing"
+            },
+            {
+              "description": "Bookmarks, before firing",
+              "src": "assets/photos/fused-glass-bookmarks.jpg",
+              "alt": "Two glass bookmarks laid out with blue letters E and D and amber and green flowers",
+              "caption": "Bookmarks, before firing"
+            },
+            {
+              "description": "Flowers, mid-cut",
+              "src": "assets/photos/fused-glass-flowers.jpg",
+              "alt": "Amber and green glass pieces arranged into flowers on clear glass, beside a glass cutter",
+              "caption": "Flowers, mid-cut"
             }
           ]
         },
         {
           "id": "crochet-and-wool-3",
           "heading": "Crochet and wool",
-          "text": "[Text to come]",
+          "text": "I love crochet. One of my favourite makes is this little yellow Belle dress, with a red rose and a frilly cream hem.",
           "photos": [
             {
-              "description": "crochet piece",
-              "src": "",
-              "alt": "crochet piece",
-              "caption": "crochet piece"
+              "description": "A little Belle dress",
+              "src": "assets/photos/crochet-belle-dress.jpg",
+              "alt": "A small crocheted yellow dress with a red rose and a ruffled cream hem, on a hanger",
+              "caption": "A little Belle dress"
             },
             {
-              "description": "crochet piece",
+              "description": "Another crochet piece",
               "src": "",
-              "alt": "crochet piece",
-              "caption": "crochet piece"
+              "alt": "Another crochet piece",
+              "caption": "Another crochet piece"
             }
           ]
         },
@@ -662,16 +724,16 @@ window.SHELF_CONTENT = {
           "text": "[Text to come]",
           "photos": [
             {
-              "description": "sewing project",
+              "description": "A sewing project",
               "src": "",
-              "alt": "sewing project",
-              "caption": "sewing project"
+              "alt": "A sewing project",
+              "caption": "A sewing project"
             },
             {
-              "description": "sewing project",
+              "description": "Another sewing project",
               "src": "",
-              "alt": "sewing project",
-              "caption": "sewing project"
+              "alt": "Another sewing project",
+              "caption": "Another sewing project"
             }
           ]
         },
@@ -681,16 +743,16 @@ window.SHELF_CONTENT = {
           "text": "[Text to come]",
           "photos": [
             {
-              "description": "painting",
+              "description": "A painting",
               "src": "",
-              "alt": "painting",
-              "caption": "painting"
+              "alt": "A painting",
+              "caption": "A painting"
             },
             {
-              "description": "painting",
+              "description": "Another painting",
               "src": "",
-              "alt": "painting",
-              "caption": "painting"
+              "alt": "Another painting",
+              "caption": "Another painting"
             }
           ]
         },
@@ -700,10 +762,10 @@ window.SHELF_CONTENT = {
           "text": "I adore Halloween and go all out every year. [Add what you make, such as costumes, decorations or carved pumpkins.]",
           "photos": [
             {
-              "description": "Halloween costume",
+              "description": "A Halloween costume",
               "src": "",
-              "alt": "Halloween costume",
-              "caption": "Halloween costume"
+              "alt": "A Halloween costume",
+              "caption": "A Halloween costume"
             },
             {
               "description": "Halloween decorations",
@@ -729,10 +791,16 @@ window.SHELF_CONTENT = {
           "text": "I'm a mechanical engineer who builds programmes, communities and products, based between Dublin and Oxford. I like making things, anything from a race car to a stained glass panel.\n\nOutside my projects, I love all things creative: crochet, stained glass, gardening and painting. I also volunteer as a rescuer with Seal Rescue Ireland.",
           "photos": [
             {
-              "description": "a favourite photo of me",
-              "src": "",
-              "alt": "A favourite photo of me",
-              "caption": "a little about me"
+              "description": "Me!",
+              "src": "assets/photos/lucy.jpg",
+              "alt": "Lucy smiling, with long dark curly hair and a red dotted top",
+              "caption": "Me!"
+            },
+            {
+              "description": "At a 4Voices event",
+              "src": "assets/photos/4voices.jpg",
+              "alt": "Lucy in a teal dress beside a 4Voices banner about the gender history of Europe",
+              "caption": "At a 4Voices event"
             }
           ]
         }

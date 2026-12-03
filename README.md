@@ -14,7 +14,7 @@ The first eight books, in order, are Work History; University (and building cool
 
 Every book opens to a generated numbered contents page. Select a section to jump to it; select Contents on any text or photo page to return. Desktop shows a two-page spread per section. Phones show the text and photos on separate pages, with one contents page at the start. Arrows, clickable corners, keyboard arrows, and swipes turn pages. Escape and Back to shelf close the reader. Cross-book links open the other book’s contents; browser Back still closes the reader. Sounds are off by default and can be enabled inside the reader. Reduced-motion preferences use fades.
 
-All 41 sections and 53 photo slots come from Lucy’s supplied notes and CV. Remaining bracketed editing notes (Tech Bros events, the walking pet, Halloween, and the Arts and Crafts texts) are for Lucy to finish.
+All 43 sections and 60 photo slots come from Lucy’s notes, CV and decks: 25 real photos, 9 sketches, and 26 labelled blanks for photos still to find. Remaining bracketed editing notes (Tech Bros events, the walking pet, Halloween, Sewing and Painting) are for Lucy to finish.
 
 ## Edit content and add photos
 
@@ -57,3 +57,9 @@ A smaller ninth book, About me, contains an editable personal introduction and p
 ## Antique library look
 
 `vintage.css` (loaded last) gives the shelf its tooled-leather volumes, gilt frame, rustic walnut shelves, cast-iron brackets, sprigged wallpaper and window light. Gold spine icons and fleurons are drawn in `app.js` (`SPINE_ICONS`, keyed by book `id`; a book without one shows its `symbol`). Long spine titles shrink automatically to fit between the raised bands. New artwork, all hand-written SVG: `leather.svg`, `gilt-frame.svg`, `bracket-scroll.svg`, `armillary.svg`, `wallpaper-sprigs.svg`, `sunlight.svg`. Desktop uses the long trailing pothos; phones keep the trimmed one.
+
+## Photos, sketches and outside links
+
+Real photos live in `assets/photos/` (cropped from Lucy's screenshots and resized to 1100 px). Pencil-and-watercolour stand-ins for ideas that have no photo yet live in `assets/sketches/` (hand-written SVG). Any photo with an empty `src` shows a labelled blank slot; its description says which photo would be great there. Deck covers for Segais and Neri were rendered from Lucy's PDFs.
+
+A section can also have `link: { url, text }` for a link outside the site, opened in a new tab (for example Patch's impact report).
