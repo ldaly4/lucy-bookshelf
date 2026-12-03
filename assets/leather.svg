@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+<!-- Grey bump map of old crackled leather; CSS overlays it on each book colour. -->
+<defs>
+<filter id="l" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="3" seed="3" stitchTiles="stitch" result="grain"/>
+<feDiffuseLighting in="grain" surfaceScale="1.8" diffuseConstant=".56" lighting-color="#fff" result="pebble"><feDistantLight azimuth="225" elevation="55"/></feDiffuseLighting>
+<feTurbulence type="turbulence" baseFrequency=".022 .045" numOctaves="4" seed="9" stitchTiles="stitch" result="veins"/>
+<feColorMatrix in="veins" type="matrix" values="0 0 0 0 .12  0 0 0 0 .08  0 0 0 0 .05  -8 0 0 0 1.1" result="cracks"/>
+<feColorMatrix in="veins" type="matrix" values="0 0 0 0 .78  0 0 0 0 .7  0 0 0 0 .56  3 0 0 0 -2.1" result="patches"/>
+<feGaussianBlur in="cracks" stdDeviation=".35" result="cracksSoft"/>
+<feMerge><feMergeNode in="pebble"/><feMergeNode in="patches"/><feMergeNode in="cracksSoft"/></feMerge>
+</filter>
+</defs>
+<rect width="260" height="260" filter="url(#l)"/>
+</svg>

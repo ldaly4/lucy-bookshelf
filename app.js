@@ -18,6 +18,39 @@
     photo.decoding = 'async';
     $('shelf-photo').replaceChildren(photo);
   }
+  // Gold-tooled spine artwork. Strokes and fills use the #gilt gradient in index.html.
+  // A book without an icon here shows its `symbol` from content.js instead.
+  const SPINE_ICONS = {
+    'work-history': '<circle cx="24" cy="24" r="13" stroke-width="6" stroke-dasharray="4.6 5.6"/><circle cx="24" cy="24" r="9.5" stroke-width="3.4"/><circle cx="24" cy="24" r="3.2" stroke-width="2.4"/>',
+    'university': '<path d="M12 31c4-3 8-3 12 0 4-3 8-3 12 0V19c-4-3-8-3-12 0-4-3-8-3-12 0ZM24 19v12" stroke-width="2"/><g class="fill"><path d="M8 21q-4-2-3-6 4 2 3 6ZM8 27q-4-1-4-5 4 1 4 5ZM10 33q-4 0-5-4 4 0 5 4ZM14 38q-4 1-6-3 4-1 6 3Z"/><path d="M8 21q-4-2-3-6 4 2 3 6ZM8 27q-4-1-4-5 4 1 4 5ZM10 33q-4 0-5-4 4 0 5 4ZM14 38q-4 1-6-3 4-1 6 3Z" transform="matrix(-1 0 0 1 48 0)"/></g><path d="M9 17c-3 9-1 17 9 23M39 17c3 9 1 17-9 23" stroke-width="1.6"/>',
+    'communities': '<g class="fill"><circle cx="24" cy="15" r="4.6"/><circle cx="12.5" cy="19" r="3.7"/><circle cx="35.5" cy="19" r="3.7"/><path d="M15 34c0-6 4-10 9-10s9 4 9 10Z"/><path d="M4.5 33c0-5 3.5-8 8-8 2 0 3.6.6 4.7 1.6-2 2-3.2 4-3.2 6.4ZM43.5 33c0-5-3.5-8-8-8-2 0-3.6.6-4.7 1.6 2 2 3.2 4 3.2 6.4Z"/></g>',
+    'vapebox': '<path d="M9 16h26v16H9ZM35 21h4v6h-4" stroke-width="2.6"/><path class="fill" d="M15 29c0-6 5-9.5 13-9.5 0 6.5-5 9.5-13 9.5Z"/>',
+    'water-projects': '<path d="M24 7c-5 7-8.5 11-8.5 15.5a8.5 8.5 0 0 0 17 0C32.5 18 29 14 24 7Z" stroke-width="2.4"/><path d="M6 35c3-2.5 6-2.5 9 0s6 2.5 9 0 6-2.5 9 0 6 2.5 9 0M6 41c3-2.5 6-2.5 9 0s6 2.5 9 0 6-2.5 9 0 6 2.5 9 0" stroke-width="2.2"/>',
+    'software-projects': '<path d="M16 15l-9 9 9 9M32 15l9 9-9 9M27.5 11l-7 26" stroke-width="3"/>',
+    'hardware-projects': '<rect x="14" y="14" width="20" height="20" rx="2" stroke-width="2.4"/><rect x="19.5" y="19.5" width="9" height="9" stroke-width="1.8"/><path d="M18 7v7M24 7v7M30 7v7M18 34v7M24 34v7M30 34v7M7 18h7M7 24h7M7 30h7M34 18h7M34 24h7M34 30h7" stroke-width="2"/>',
+    'arts-and-crafts': '<path d="M23 9c-9 0-16 6-16 14 0 7 6 12 12 12 3 0 3.4-2 2-4s0-4 3-4h5c4 0 7-3 7-7 0-6-6-11-13-11Z" stroke-width="2.4"/><g class="fill"><circle cx="14.5" cy="21" r="2.4"/><circle cx="19.5" cy="15" r="2.4"/><circle cx="27" cy="14.5" r="2.4"/><path d="M27 31c-2.4 1-4 3-3.4 6.4 3.4.2 5.6-1.8 6.4-4.4Z"/></g><path d="M43 7 29 31" stroke-width="3"/>',
+    'about-me': '<path class="fill" d="M40 6C25 9 15 20 13 36c8-2 18-9 22-20-4 2-7 3-10 3 5-2 9-6 15-13Z"/><path d="M9 42 27 19" stroke-width="2"/>'
+  };
+  const FLEURON = '<g class="fill"><path d="M24 2c-3.4 4-4.4 8.4 0 12.6 4.4-4.2 3.4-8.6 0-12.6Z"/><path d="M23.6 15c-2.2-4.2-6.6-6.2-9.8-4 2.2 1.2 4.4 3.4 9.8 4ZM24.4 15c2.2-4.2 6.6-6.2 9.8-4-2.2 1.2-4.4 3.4-9.8 4Z"/><circle cx="24" cy="19" r="1.7"/><circle cx="6" cy="22.5" r="1.3"/><circle cx="42" cy="22.5" r="1.3"/></g><path d="M22 18c-4.5-.4-9.5 1-12.5 3.6-1.8 1.8-.6 3.6 1.2 3.2s1.8-2.6.2-2.6M26 18c4.5-.4 9.5 1 12.5 3.6 1.8 1.8.6 3.6-1.2 3.2s-1.8-2.6-.2-2.6" stroke-width="1.5"/>';
+  function gilded(paths, box = '0 0 48 48') {
+    return `<svg viewBox="${box}" aria-hidden="true" focusable="false" fill="none" stroke="url(#gilt)" stroke-linecap="round" stroke-linejoin="round">${paths}</svg>`;
+  }
+  function ornament(position) {
+    const node = el('span', `spine-ornament ${position}`);
+    node.innerHTML = gilded(FLEURON, '0 0 48 28');
+    return node;
+  }
+  // Long titles shrink until they fit between the spine's raised bands.
+  function fitSpineTitles() {
+    document.querySelectorAll('.spine-title').forEach(title => {
+      title.style.fontSize = '';
+      let size = parseFloat(getComputedStyle(title).fontSize);
+      while (size > 11 && (title.scrollWidth > title.clientWidth + 1 || title.scrollHeight > title.clientHeight + 1)) {
+        size -= .5;
+        title.style.fontSize = `${size}px`;
+      }
+    });
+  }
   content.books.forEach((item, index) => {
     const button = el('button', 'book-spine');
     button.id = `spine-${item.id}`;
@@ -29,7 +62,10 @@
     button.setAttribute('aria-haspopup', 'dialog');
     const spineTitle = el('span', 'spine-title', item.spineTitle || item.title);
     if (item.spineSubtitle) spineTitle.append(el('span', 'spine-subtitle', item.spineSubtitle));
-    button.append(el('span', 'spine-material'), el('span', 'spine-number', `VOL. ${String(index + 1).padStart(2, '0')}`), spineTitle, el('span', 'spine-symbol', item.symbol));
+    const symbol = el('span', 'spine-symbol');
+    if (SPINE_ICONS[item.id]) symbol.innerHTML = gilded(SPINE_ICONS[item.id]);
+    else symbol.textContent = item.symbol;
+    button.append(el('span', 'spine-material'), el('span', 'spine-number', `VOL. ${String(index + 1).padStart(2, '0')}`), ornament('top'), spineTitle, symbol, ornament('bottom'));
     button.addEventListener('click', () => {
       playSound('click');
       history.pushState({ bookshelf: true, book: item.id }, '', `#${item.id}`);
@@ -37,6 +73,9 @@
     });
     $('bookshelf').append(button);
   });
+  fitSpineTitles();
+  document.fonts?.ready.then(fitSpineTitles);
+  addEventListener('resize', () => { clearTimeout(fitSpineTitles.timer); fitSpineTitles.timer = setTimeout(fitSpineTitles, 120); });
   // Sounds are synthesized locally: no downloads, tracking, or audio files.
   function playSound(type) {
     if (!soundEnabled) return;

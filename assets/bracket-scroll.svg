@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="104" viewBox="0 0 80 104">
+<!-- Cast-iron shelf bracket with Victorian scrolls and a bronze rub on the high points. -->
+<defs>
+<linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7a6a4f"/><stop offset=".3" stop-color="#3b332a"/><stop offset=".7" stop-color="#2a241e"/><stop offset="1" stop-color="#5d503d"/></linearGradient>
+<filter id="cast" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation=".9" result="b"/>
+<feSpecularLighting in="b" surfaceScale="2.6" specularConstant=".55" specularExponent="16" lighting-color="#e3c48d" result="s"><feDistantLight azimuth="225" elevation="40"/></feSpecularLighting>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/><feComposite in="SourceGraphic" in2="si" operator="arithmetic" k2="1" k3=".9"/></filter>
+</defs>
+<g filter="url(#cast)" fill="none" stroke="url(#i)" stroke-linecap="round">
+<path d="M8 2v90" stroke-width="8.5"/><path d="M6 5h70" stroke-width="8.5"/>
+<path d="M11 88C22 70 32 56 44 38S64 13 74 8" stroke-width="5.4"/>
+<path d="M11 52c14 2 26-4 26-16 0-8-6-12-12-10s-7 10-1 12" stroke-width="4.4"/>
+<path d="M44 9c-2 8 3 16 11 16 6 0 9-5 7-9s-8-3-7 1" stroke-width="4"/>
+<path d="M11 80c9-1 15-7 14-15-1-5-6-6-8-3s0 6 3 5" stroke-width="3.6"/>
+<path d="M8 96c0 4 1 6 0 7" stroke-width="5"/>
+</g>
+<g fill="#1f1a15"><circle cx="8" cy="22" r="2.2"/><circle cx="8" cy="74" r="2.2"/><circle cx="58" cy="5" r="1.8"/></g>
+<g fill="#b59a6c" opacity=".7"><circle cx="7.4" cy="21.4" r=".7"/><circle cx="7.4" cy="73.4" r=".7"/></g>
+</svg>

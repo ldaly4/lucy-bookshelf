@@ -18,15 +18,28 @@ window.SHELF_CONTENT = {
     {
       "id": "work-history",
       "title": "Work History",
-      "color": "#934b3a",
-      "height": 334,
-      "width": 91,
+      "color": "#7b3426",
+      "height": 372,
+      "width": 94,
       "symbol": "✳",
       "sections": [
         {
+          "id": "green-room-institute-of-ambition-0",
+          "heading": "Green Room Institute of Ambition",
+          "text": "House Manager, since October 2026\n\nThe Green Room is a residential fellowship in Delvin, Co. Westmeath, that brings together talented builders, thinkers and writers to work on projects, start companies and think deeply about philosophy and ideas. I run the house day to day, look after the fellows and their requests, and keep the residency running smoothly. Alongside the role, I'm developing my own projects, including freshwater monitoring through my beVisioneers fellowship.",
+          "photos": [
+            {
+              "description": "the Green Room house",
+              "src": "",
+              "alt": "the Green Room house",
+              "caption": "the Green Room house"
+            }
+          ]
+        },
+        {
           "id": "patch-1",
           "heading": "Patch",
-          "text": "I first came to Patch as a member of the 2023 summer accelerator. I later came back as Programme Manager and then became Platform Director. I ran the summer accelerator, the grants programme and Young Builders Week, and managed partnerships with Stripe, OpenAI, Rethink Ireland and NDRC worth over €800,000.",
+          "text": "I first came to Patch as a member of the 2023 summer accelerator. I later came back as Programme Manager and then became Platform Director. I ran the summer accelerator, the grants programme and Young Builders Week, and managed partnerships with Stripe, OpenAI, Rethink Ireland and NDRC worth over €800,000, covering supporter reporting, donor events and contract renegotiations.\n\nI also negotiated a new partnership with OpenAI, and led the campaign to bring Patch to Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.",
           "photos": [
             {
               "description": "Patch team or cohort",
@@ -45,7 +58,7 @@ window.SHELF_CONTENT = {
         {
           "id": "record-recruitment-2",
           "heading": "Record recruitment",
-          "text": "In 2026 we had 425 applications, our biggest year ever. We worked hard to make the cohort more balanced by gender and to reach young people all over the country, not just Dublin. (We got an application from every county!)",
+          "text": "Applications grew from 150 to 300 in my first recruitment cycle, and to 425 in my second, in 2026, our biggest year ever. We worked hard to make the cohort more balanced by gender and to reach young people all over the country, not just Dublin. 40% of applicants were women, and we got an application from every county!",
           "photos": [
             {
               "description": "the 2026 cohort",
@@ -58,7 +71,7 @@ window.SHELF_CONTENT = {
         {
           "id": "young-builders-week-3",
           "heading": "Young Builders Week",
-          "text": "I started and ran Young Builders Week with OpenAI, [their first residential AI camp for young people]. We brought 24 secondary school students to Dogpatch Labs for a week to build cool things with AI. It was amazing to see how far they pushed what they could make, and how much they learned, in just five days.",
+          "text": "I started and ran Young Builders Week with OpenAI, the first programme of its kind they ran. We brought 24 secondary school students, aged 16 and 17, to Dogpatch Labs for a week to build cool things with AI on their own projects. It was amazing to see how far they pushed what they could make, and how much they learned, in just five days.",
           "photos": [
             {
               "description": "students building",
@@ -77,7 +90,7 @@ window.SHELF_CONTENT = {
         {
           "id": "hban-4",
           "heading": "HBAN",
-          "text": "Operations Associate\nI ran events and day-to-day operations, did initial screening and deck reviews for pitches going to angel investors, and worked with the other HBAN hubs across Ireland.",
+          "text": "Operations Associate\n\nHBAN is Ireland's business angel network. I ran high-profile investor events, where every detail had to be right, and handled day-to-day operations like newsletters, administration and data management. I did initial screening and deck reviews for pitches going to angel investors, and worked with the other HBAN hubs across Ireland to coordinate events and investments.",
           "photos": [
             {
               "description": "HBAN event",
@@ -90,7 +103,7 @@ window.SHELF_CONTENT = {
         {
           "id": "bbam-aircraft-leasing-5",
           "heading": "BBAM Aircraft Leasing",
-          "text": "Technical Analyst\nI did a lot of SQL and data analysis, and worked out ways to automate and improve the team's processes.",
+          "text": "Technical Analyst\n\nI used SQL, data analysis and process automation to manage aircraft maintenance and lease records, and worked out ways to improve the team's processes. I also reported on the ongoing locations of Russian aircraft.",
           "photos": [
             {
               "description": "BBAM",
@@ -107,15 +120,28 @@ window.SHELF_CONTENT = {
       "title": "University (and building cool cars)",
       "spineTitle": "University",
       "spineSubtitle": " (and building cool cars)",
-      "color": "#b3944f",
-      "height": 368,
-      "width": 110,
+      "color": "#8c5524",
+      "height": 376,
+      "width": 96,
       "symbol": "⚙",
       "sections": [
         {
+          "id": "the-degree-0",
+          "heading": "The degree",
+          "text": "I studied Mechanical Engineering at Trinity College Dublin and graduated in 2023 with an MAI, an integrated master's. Alongside my degree, I did a Level 7 Certificate in Innovation and Entrepreneurship at Trinity Business School.",
+          "photos": [
+            {
+              "description": "Trinity College Dublin",
+              "src": "",
+              "alt": "Trinity College Dublin",
+              "caption": "Trinity College Dublin"
+            }
+          ]
+        },
+        {
           "id": "formula-trinity-1",
           "heading": "Formula Trinity",
-          "text": "I was Team Captain of Formula Trinity when the team built its first ever race car. It's where I met my best friends. We had a great time, learned so much, and built something really cool.",
+          "text": "I was Team Captain of Formula Trinity for two years, and led the team to build the university's first ever race car. It's where I met my best friends. We had a great time, learned so much, and built something really cool.",
           "photos": [
             {
               "description": "the first car",
@@ -134,7 +160,7 @@ window.SHELF_CONTENT = {
         {
           "id": "what-we-won-2",
           "heading": "What we won",
-          "text": "The Aston Martin Diversity and Inclusion Award and Best Newcomer.",
+          "text": "The Aston Martin Diversity and Inclusion Award, the Best Real-World AI Award and Best Newcomer.",
           "photos": [
             {
               "description": "awards",
@@ -147,7 +173,7 @@ window.SHELF_CONTENT = {
         {
           "id": "what-i-did-3",
           "heading": "What I did",
-          "text": "I started out in the chassis department, then moved into running the team. I did a bit of everything: bringing in sponsors, starting our marketing, and keeping things moving. For the second car, I was COO.",
+          "text": "I started out as Chassis Lead, then moved into running the team. I did a bit of everything: bringing in the sponsorship that funded the build and a trip to Silverstone, starting our marketing, and keeping things moving. Our social media grew to over 20,000 followers and millions of views across platforms. For the second car, I was COO.",
           "photos": [
             {
               "description": "working on the chassis",
@@ -175,6 +201,23 @@ window.SHELF_CONTENT = {
               "caption": "race day"
             }
           ]
+        },
+        {
+          "id": "smart-cycling-gloves-5",
+          "heading": "Smart cycling gloves",
+          "text": "I designed cycling gloves with haptic feedback that tell the rider when to turn left or right. They won the TFI Smart Travel Innovation Design Award.",
+          "photos": [
+            {
+              "description": "the gloves",
+              "src": "",
+              "alt": "the gloves",
+              "caption": "the gloves"
+            }
+          ],
+          "bookLink": {
+            "book": "hardware-projects",
+            "text": "More hardware in Hardware Projects"
+          }
         }
       ],
       "ink": "#3e3625"
@@ -182,15 +225,15 @@ window.SHELF_CONTENT = {
     {
       "id": "communities",
       "title": "Communities",
-      "color": "#617355",
-      "height": 353,
-      "width": 92,
+      "color": "#34503a",
+      "height": 370,
+      "width": 94,
       "symbol": "✿",
       "sections": [
         {
           "id": "patch-1",
           "heading": "Patch",
-          "text": "Patch was the first community that really changed things for me, so after the 2023 accelerator, I came back to help build it for the next groups of young people. [Add a line about the cohort, grantees, or events like the Derry build day.]",
+          "text": "Patch was the first community that really changed things for me, so after the 2023 accelerator, I came back to help build it for the next groups of young people. I led our push into Northern Ireland and Ulster, running events with Hightop in Derry and Ormeau Labs in Belfast.",
           "photos": [
             {
               "description": "Patch community event",
@@ -239,7 +282,7 @@ window.SHELF_CONTENT = {
         {
           "id": "demos-anon-4",
           "heading": "Demos Anon",
-          "text": "I went to Dublin's biggest hacker meetup for eight months, then organised it for about a year and a half.",
+          "text": "I went to Demos Anon, Dublin's largest hacker meetup, for eight months, then organised it for about a year and a half.",
           "photos": [
             {
               "description": "Demos Anon night",
@@ -252,13 +295,30 @@ window.SHELF_CONTENT = {
         {
           "id": "washington-ireland-programme-5",
           "heading": "Washington Ireland Programme",
-          "text": "I took part in the Washington Ireland Programme in 2026. My group wrote a policy report on how art is used in human rights advocacy, looking at examples from Palestine, South Africa, Chile, Colombia, South Sudan, Syria and Berlin. Our main recommendation was called Snáithe.",
+          "text": "I took part in the Washington Ireland Programme in 2026, as part of the WIP Academy. My group wrote a policy report on how art is used in human rights advocacy, looking at examples from Palestine, South Africa, Chile, Colombia, South Sudan, Syria and Berlin. Our main recommendation was called Snáithe. I also worked on a tool to help young people buy homes, which became HomePath.",
           "photos": [
             {
               "description": "Washington Ireland Programme group",
               "src": "",
               "alt": "Washington Ireland Programme group",
               "caption": "Washington Ireland Programme group"
+            }
+          ],
+          "bookLink": {
+            "book": "software-projects",
+            "text": "See HomePath in Software Projects"
+          }
+        },
+        {
+          "id": "seal-rescue-ireland-6",
+          "heading": "Seal Rescue Ireland",
+          "text": "I volunteer as a rescuer with Seal Rescue Ireland.",
+          "photos": [
+            {
+              "description": "seal rescue",
+              "src": "",
+              "alt": "seal rescue",
+              "caption": "seal rescue"
             }
           ]
         }
@@ -267,9 +327,9 @@ window.SHELF_CONTENT = {
     {
       "id": "vapebox",
       "title": "VapeBox",
-      "color": "#6f7971",
-      "height": 305,
-      "width": 85,
+      "color": "#4b5652",
+      "height": 366,
+      "width": 90,
       "symbol": "♧",
       "sections": [
         {
@@ -288,7 +348,7 @@ window.SHELF_CONTENT = {
         {
           "id": "our-idea-2",
           "heading": "Our idea",
-          "text": "Most people want to recycle and act responsibly, but it's often hard to do. If it was really easy, they would. So Katelyn Davis and I set up VapeBox, a social enterprise that made vape recycling easy.",
+          "text": "Most people want to recycle and act responsibly, but it's often hard to do. If it was really easy, they would. So Katelyn Davis and I set up VapeBox, a social enterprise that made vape recycling easy. I was co-founder and Product Lead from March to December 2023.",
           "photos": [
             {
               "description": "the VapeBox",
@@ -301,7 +361,7 @@ window.SHELF_CONTENT = {
         {
           "id": "what-we-did-3",
           "heading": "What we did",
-          "text": "We brought VapeBox to Electric Picnic, which was a highlight. We won the Enactus Ireland National Final and reached the top 16 at the Enactus World Cup, which Ireland hasn't often done.",
+          "text": "We placed collection points in bars and universities across Ireland and recycled thousands of vapes. VapeBox became an official partner of Electric Picnic, Ireland's largest festival, which was a highlight. We won the Enactus Ireland National Final and reached the top 16 at the Enactus World Cup, which Ireland hasn't often done.",
           "photos": [
             {
               "description": "Electric Picnic",
@@ -335,15 +395,15 @@ window.SHELF_CONTENT = {
     {
       "id": "water-projects",
       "title": "Water Projects",
-      "color": "#4f737b",
-      "height": 342,
-      "width": 98,
+      "color": "#2f5866",
+      "height": 374,
+      "width": 94,
       "symbol": "≈",
       "sections": [
         {
           "id": "the-fellowship-1",
           "heading": "The fellowship",
-          "text": "I'm a Mercedes-Benz beVisioneers Fellow, chosen as one of the top 3 out of 500 applicants.",
+          "text": "I'm a Mercedes-Benz beVisioneers Fellow, chosen as one of the top 3 of 500 fellows to be mentored by Mercedes-Benz board members.",
           "photos": [
             {
               "description": "beVisioneers",
@@ -356,7 +416,7 @@ window.SHELF_CONTENT = {
         {
           "id": "what-i-m-working-on-now-2",
           "heading": "What I'm working on now",
-          "text": "I'm looking at ways to track where pollution gets into Irish rivers and lakes, using sensors at the source, along with maps and citizen science to follow where it goes. I'm talking to councils and sites around Westmeath, Meath and Dublin about piloting it.",
+          "text": "I'm developing low-cost sensor and computer vision monitoring for Irish lakes and rivers, to track where pollution gets in. Sensors at the source work alongside maps and citizen science to follow where it goes. Pilot projects begin in three Irish national parks in winter 2026, and I'm talking to councils and sites around Westmeath, Meath and Dublin too.",
           "photos": [
             {
               "description": "river or lake site",
@@ -382,7 +442,7 @@ window.SHELF_CONTENT = {
         {
           "id": "european-citizens-initiative-for-water-4",
           "heading": "European Citizens' Initiative for Water",
-          "text": "I co-organised the European Citizens' Initiative for Water. [More to come.]",
+          "text": "I co-organised the European Citizens' Initiative for Water, campaigning for the EU to treat water cleanliness with the same priority as carbon emissions.",
           "photos": [
             {
               "description": "European Citizens' Initiative for Water",
@@ -397,9 +457,9 @@ window.SHELF_CONTENT = {
     {
       "id": "software-projects",
       "title": "Software Projects",
-      "color": "#ae7356",
-      "height": 355,
-      "width": 100,
+      "color": "#8a3a28",
+      "height": 372,
+      "width": 94,
       "symbol": "⌘",
       "sections": [
         {
@@ -469,9 +529,9 @@ window.SHELF_CONTENT = {
     {
       "id": "hardware-projects",
       "title": "Hardware Projects",
-      "color": "#776747",
-      "height": 326,
-      "width": 100,
+      "color": "#525632",
+      "height": 370,
+      "width": 94,
       "symbol": "⚒",
       "sections": [
         {
@@ -488,30 +548,51 @@ window.SHELF_CONTENT = {
           ]
         },
         {
-          "id": "project-2",
-          "heading": "[project]",
-          "text": "[Text to come]",
+          "id": "freshwater-sensors-2",
+          "heading": "Freshwater sensors",
+          "text": "Low-cost sensors and computer vision for monitoring Irish lakes and rivers, built through my beVisioneers fellowship. Pilots begin in three Irish national parks in winter 2026.",
           "photos": [
             {
-              "description": "project",
+              "description": "sensor prototype",
               "src": "",
-              "alt": "project",
-              "caption": "project"
+              "alt": "sensor prototype",
+              "caption": "sensor prototype"
+            }
+          ],
+          "bookLink": {
+            "book": "water-projects",
+            "text": "Read more in Water Projects"
+          }
+        },
+        {
+          "id": "smart-cycling-gloves-3",
+          "heading": "Smart cycling gloves",
+          "text": "Cycling gloves with haptic feedback that tell the rider when to turn left or right. They won the TFI Smart Travel Innovation Design Award.",
+          "photos": [
+            {
+              "description": "the gloves",
+              "src": "",
+              "alt": "the gloves",
+              "caption": "the gloves"
             }
           ]
         },
         {
-          "id": "project-3",
-          "heading": "[project]",
-          "text": "[Text to come]",
+          "id": "formula-trinity-race-car-4",
+          "heading": "A race car",
+          "text": "With Formula Trinity, I helped build Trinity's first race car, starting as Chassis Lead.",
           "photos": [
             {
-              "description": "project",
+              "description": "the car",
               "src": "",
-              "alt": "project",
-              "caption": "project"
+              "alt": "the car",
+              "caption": "the car"
             }
-          ]
+          ],
+          "bookLink": {
+            "book": "university",
+            "text": "Read the story in University"
+          }
         }
       ],
       "ink": "#eee0bf"
@@ -519,9 +600,9 @@ window.SHELF_CONTENT = {
     {
       "id": "arts-and-crafts",
       "title": "Arts and Crafts",
-      "color": "#77617c",
-      "height": 346,
-      "width": 98,
+      "color": "#5b3a5e",
+      "height": 374,
+      "width": 94,
       "symbol": "✂",
       "sections": [
         {
@@ -637,15 +718,15 @@ window.SHELF_CONTENT = {
     {
       "id": "about-me",
       "title": "About me",
-      "color": "#96796e",
-      "height": 254,
-      "width": 65,
+      "color": "#6d4433",
+      "height": 326,
+      "width": 86,
       "symbol": "♡",
       "sections": [
         {
           "id": "a-little-about-me",
           "heading": "A little about me",
-          "text": "[Add a few lines about yourself, what matters to you, and what you enjoy outside your projects.]",
+          "text": "I'm a mechanical engineer who builds programmes, communities and products, based between Dublin and Oxford. I like making things, anything from a race car to a stained glass panel.\n\nOutside my projects, I love all things creative: crochet, stained glass, gardening and painting. I also volunteer as a rescuer with Seal Rescue Ireland.",
           "photos": [
             {
               "description": "a favourite photo of me",

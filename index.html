@@ -20,28 +20,32 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="details.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="vintage.css">
   <script src="content.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
+  <svg class="gilt-defs" aria-hidden="true" focusable="false"><defs><linearGradient id="gilt" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="10" y2="46"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".35" stop-color="#dcae55"/><stop offset=".6" stop-color="#b78433"/><stop offset=".8" stop-color="#e9c674"/><stop offset="1" stop-color="#9a6b27"/></linearGradient></defs></svg>
   <a class="skip-link" href="#bookshelf">Skip to the books</a>
   <main id="home">
     <h1 class="sr-only">Lucy Maria Daly’s bookshelf</h1>
     <section class="keepsake-shelf" aria-label="A shelf of keepsakes">
       <div class="keepsake-objects">
-        <img class="trailing-plant" src="assets/trimmed-pothos.webp" alt="" width="700" height="631" decoding="async">
+        <picture><source media="(max-width: 767px)" srcset="assets/trimmed-pothos.webp" width="700" height="631"><img class="trailing-plant" src="assets/trailing-pothos.webp" alt="" width="600" height="1800" decoding="async"></picture>
+        <div class="globe-on-books" aria-hidden="true"><img class="armillary" src="assets/armillary.svg" alt="" width="110" height="140"><span class="small-book small-book-green"></span><span class="small-book small-book-red"></span></div>
         <div class="photo-frame">
           <div id="shelf-photo" class="photo-mat"><div class="photo-placeholder" aria-hidden="true"></div><span class="sr-only">A frame ready for Lucy’s photograph.</span></div>
         </div>
         <div class="stained-glass" aria-hidden="true"><img class="glass-art" src="assets/stained-glass.webp" alt="" width="500" height="608" decoding="async"></div>
       </div>
-      <div class="shelf" aria-hidden="true"><span></span><img class="shelf-bracket" src="assets/shelf-bracket.svg" alt="" width="52" height="65"><img class="shelf-bracket bracket-right" src="assets/shelf-bracket.svg" alt="" width="52" height="65"></div>
+      <div class="shelf" aria-hidden="true"><span></span><img class="shelf-bracket" src="assets/bracket-scroll.svg" alt="" width="80" height="104"><img class="shelf-bracket bracket-right" src="assets/bracket-scroll.svg" alt="" width="80" height="104"></div>
       <div class="shelf-shadow" aria-hidden="true"></div>
     </section>
     <section class="library" aria-label="Nine books about my life">
       <div class="shelf-scene">
         <div id="bookshelf" class="books" tabindex="-1" aria-label="Choose a book"></div>
-        <div class="shelf" aria-hidden="true"><span></span><img class="shelf-bracket" src="assets/shelf-bracket.svg" alt="" width="52" height="65"><img class="shelf-bracket bracket-right" src="assets/shelf-bracket.svg" alt="" width="52" height="65"></div>
+        <div class="shelf" aria-hidden="true"><span></span><img class="shelf-bracket" src="assets/bracket-scroll.svg" alt="" width="80" height="104"><img class="shelf-bracket bracket-right" src="assets/bracket-scroll.svg" alt="" width="80" height="104"></div>
         <div class="shelf-shadow" aria-hidden="true"></div>
       </div>
     </section>

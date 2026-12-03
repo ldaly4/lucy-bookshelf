@@ -14,7 +14,7 @@ The first eight books, in order, are Work History; University (and building cool
 
 Every book opens to a generated numbered contents page. Select a section to jump to it; select Contents on any text or photo page to return. Desktop shows a two-page spread per section. Phones show the text and photos on separate pages, with one contents page at the start. Arrows, clickable corners, keyboard arrows, and swipes turn pages. Escape and Back to shelf close the reader. Cross-book links open the other book’s contents; browser Back still closes the reader. Sounds are off by default and can be enabled inside the reader. Reduced-motion preferences use fades.
 
-All 35 sections and 47 photo slots come from Lucy’s supplied notes. Bracketed editing notes remain unchanged. No unfinished claims or project details have been filled in.
+All 41 sections and 53 photo slots come from Lucy’s supplied notes and CV. Remaining bracketed editing notes (Tech Bros events, the walking pet, Halloween, and the Arts and Crafts texts) are for Lucy to finish.
 
 ## Edit content and add photos
 
@@ -53,3 +53,7 @@ Google Fonts are optional; serif, sans-serif, and cursive fallbacks keep the sit
 `details.css` adds the handwritten name, walnut shelf grain, bronze brackets, frame glass, and subtle stained-glass lighting. Its decorative SVGs total about 3.8 KB, with no additional raster images. The name uses Dancing Script from Google Fonts with a cursive fallback.
 
 A smaller ninth book, About me, contains an editable personal introduction and photo placeholder in `content.js`. The plant artwork is trimmed so it clears the first book completely on desktop and phones.
+
+## Antique library look
+
+`vintage.css` (loaded last) gives the shelf its tooled-leather volumes, gilt frame, rustic walnut shelves, cast-iron brackets, sprigged wallpaper and window light. Gold spine icons and fleurons are drawn in `app.js` (`SPINE_ICONS`, keyed by book `id`; a book without one shows its `symbol`). Long spine titles shrink automatically to fit between the raised bands. New artwork, all hand-written SVG: `leather.svg`, `gilt-frame.svg`, `bracket-scroll.svg`, `armillary.svg`, `wallpaper-sprigs.svg`, `sunlight.svg`. Desktop uses the long trailing pothos; phones keep the trimmed one.

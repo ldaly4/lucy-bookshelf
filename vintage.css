@@ -1,0 +1,280 @@
+/* Antique library look: tooled leather volumes, gilt, rustic walnut, iron brackets,
+   sprigged wallpaper and warm window light. Loaded last; earlier sheets stay as the base. */
+
+/* ---------- The room ---------- */
+body {
+  position: relative;
+  background-color: #efe2c7;
+  background-image:
+    url('assets/sunlight.svg'),
+    radial-gradient(ellipse 120% 95% at 22% 12%, transparent 45%, #3a220d26 100%),
+    radial-gradient(ellipse at 18% 10%, #fff6df66, transparent 58%),
+    radial-gradient(ellipse at 90% 95%, #5a3d1f26, transparent 65%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
+    url('assets/wallpaper-sprigs.svg');
+  background-size: max(1600px, 100%) auto, auto, auto, auto, 200px 200px, 104px 120px;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat, repeat;
+  background-blend-mode: soft-light, multiply, normal, normal, normal, normal;
+}
+.gilt-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* ---------- Rustic walnut shelves and iron brackets ---------- */
+.shelf {
+  height: 36px;
+  border: 0;
+  border-radius: 3px 3px 4px 4px;
+  background-color: #5c3a20;
+  background-image:
+    linear-gradient(#f6cf9433, transparent 16%, transparent 55%, #1c0d0570),
+    linear-gradient(90deg, #26140855, transparent 5%, transparent 95%, #26140866),
+    linear-gradient(#b27a48, #9a6438),
+    url('assets/natural-walnut.webp');
+  background-size: auto, auto, auto, 1150px auto;
+  background-position: center, center, center, 30% 55%;
+  background-blend-mode: normal, normal, multiply, normal;
+  box-shadow:
+    inset 0 1px 0 #f3c88a66,
+    inset 0 -3px 4px #1a0c0466,
+    0 2px 1px #2d190b,
+    0 24px 26px -12px #2c180966,
+    10px 36px 34px -18px #2c180955;
+}
+.shelf::before {
+  top: -10px;
+  height: 10px;
+  background-image: linear-gradient(#6e4527, #b07a4a 65%, #d8a66e), url('assets/natural-walnut.webp');
+  background-size: auto, 1150px auto;
+  background-blend-mode: multiply, normal;
+  clip-path: polygon(1.2% 0, 98.8% 0, 100% 100%, 0 100%);
+}
+.shelf::after { top: -8px; }
+.shelf-shadow { bottom: -52px; height: 46px; background: radial-gradient(ellipse, #4e321a33, transparent 70%); }
+.shelf-bracket {
+  width: 78px;
+  height: 101px;
+  top: calc(100% - 2px);
+  left: 58px;
+  filter: drop-shadow(7px 8px 4px #2e1f1230);
+}
+.shelf-bracket.bracket-right { left: auto; right: 58px; }
+
+/* ---------- Books ---------- */
+#bookshelf .book-spine {
+  background-color: var(--book);
+  background-image: url('assets/leather.svg');
+  background-size: 260px 260px;
+  background-blend-mode: overlay;
+  box-shadow: 1px 0 0 #0000004d, 6px 4px 9px #24150a66, 2px 1px 2px #24150a55;
+}
+#bookshelf .spine-material { opacity: .6; }
+#bookshelf .book-spine { filter: saturate(.82) brightness(.9); }
+#bookshelf .book-spine:hover { filter: saturate(.9) brightness(1); }
+.spine-symbol svg, .spine-ornament svg { display: block; width: 100%; height: auto; overflow: visible; }
+.spine-symbol .fill, .spine-ornament .fill { fill: url(#gilt); stroke: none; }
+.spine-symbol, .spine-ornament { filter: drop-shadow(0 1px 0 #1b0e06b0) drop-shadow(0 -.5px 0 #ffefc233); }
+#bookshelf .spine-title {
+  font-family: 'Cormorant Garamond', 'Libre Caslon Display', Georgia, serif;
+  font-weight: 700;
+  color: transparent;
+  background: linear-gradient(180deg, #fde9ab, #e0b35b 42%, #b07f31 72%, #e8c473);
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: none;
+  filter: drop-shadow(0 1px 0 #1b0e06c0) drop-shadow(0 -.5px 0 #fff0c433);
+}
+#bookshelf .spine-subtitle { font-family: inherit; font-weight: 600; }
+
+@media (min-width: 768px) {
+  .library { max-width: 1124px; }
+  .shelf-scene { padding-top: 0; }
+  #bookshelf.books {
+    justify-content: flex-start;
+    gap: 3px;
+    padding: 0 48px 0 132px;
+    min-height: 392px;
+  }
+  #bookshelf .book-spine {
+    flex: 1 1 var(--width);
+    width: auto;
+    max-width: var(--width);
+    min-width: 0;
+    border-radius: 10px 10px 5px 5px / 7px 7px 4px 4px;
+  }
+  #bookshelf .book-spine:hover { transform: translateY(-10px); }
+  /* Raised bands with gold fillets, like a hand-bound spine. */
+  #bookshelf .book-spine::before {
+    --band: linear-gradient(transparent 0 1px, #dcb463 1px 2.4px, transparent 2.4px 3.6px, #00000066 3.6px 4.6px, #ffffff30 4.6px 7.4px, #ffffff12 7.4px 9px, #00000080 9px 10.4px, transparent 10.4px 11.6px, #c79d4e 11.6px 13px, transparent 13px);
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: auto; height: auto;
+    border: 0;
+    opacity: 1;
+    box-shadow: none;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      var(--band) 0 2.5% / 100% 14px no-repeat,
+      var(--band) 0 20% / 100% 14px no-repeat,
+      var(--band) 0 49% / 100% 14px no-repeat,
+      var(--band) 0 72% / 100% 14px no-repeat,
+      var(--band) 0 97.5% / 100% 14px no-repeat;
+  }
+  /* Rounded spine: light from the upper left, worn head and tail. */
+  #bookshelf .book-spine::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    width: auto; height: auto;
+    border: 0;
+    opacity: 1;
+    box-shadow: none;
+    z-index: 4;
+    pointer-events: none;
+    border-radius: inherit;
+    background:
+      linear-gradient(#00000073, transparent 2.2%, transparent 97.4%, #00000080),
+      linear-gradient(90deg, #000000a6, #00000052 5%, transparent 14%, #fff1d02e 24%, #fff1d014 36%, transparent 50%, #0000002b 74%, #00000066 91%, #000000b3);
+  }
+  #bookshelf .spine-number { display: none; }
+  #bookshelf .spine-ornament {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    width: 60%;
+    max-width: 58px;
+    transform: translateX(-50%);
+  }
+  #bookshelf .spine-ornament.top { top: 8.5%; }
+  #bookshelf .spine-ornament.bottom { top: 79.5%; transform: translateX(-50%) rotate(180deg); }
+  #bookshelf .book-spine .spine-title {
+    top: 23.5%;
+    bottom: 53.5%;
+    left: 7px;
+    right: 7px;
+    width: auto;
+    height: auto;
+    z-index: 2;
+    transform: none;
+    writing-mode: horizontal-tb;
+    flex-direction: column;
+    gap: 2px;
+    text-align: center;
+    font-size: 23px;
+    line-height: 1.02;
+    letter-spacing: 0;
+    overflow: hidden;
+  }
+  #bookshelf .spine-subtitle { display: none; }
+  #bookshelf .spine-symbol {
+    position: absolute;
+    z-index: 2;
+    top: 52.5%;
+    bottom: auto;
+    left: 50%;
+    right: auto;
+    width: 58%;
+    max-width: 56px;
+    transform: translateX(-50%);
+    opacity: 1;
+  }
+  #bookshelf .spine-symbol:not(:has(svg)) { width: auto; font-size: 26px; color: #dcb463; }
+
+  /* ---------- Upper shelf still life ---------- */
+  .keepsake-shelf { width: min(1040px, calc(100% - 84px)); margin: 18px auto 112px; }
+  .keepsake-objects {
+    height: 272px;
+    padding: 0 132px 0 300px;
+    gap: 18px;
+    justify-content: flex-start;
+  }
+  .trailing-plant {
+    top: calc(100% - 226px);
+    bottom: auto;
+    left: -16px;
+    width: 270px;
+    height: auto;
+    object-fit: contain;
+    clip-path: polygon(0 0, 100% 0, 100% 36%, 56% 36%, 56% 100%, 0 100%);
+    filter: drop-shadow(6px 8px 6px #2e1d0e40);
+  }
+  .globe-on-books { width: 132px; }
+  .photo-frame { flex: 0 0 286px; height: 262px; }
+  .stained-glass { flex: 0 0 auto; width: 176px; height: 222px; margin-left: 4px; }
+}
+
+/* Upper shelf objects at every size. */
+.globe-on-books {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  filter: drop-shadow(5px 6px 5px #2e1d0e40);
+}
+.armillary { display: block; width: 90%; height: auto; margin-bottom: -3px; position: relative; z-index: 1; }
+.small-book {
+  display: block;
+  height: 21px;
+  border-radius: 4px 4px 3px 3px / 8px 8px 6px 6px;
+  background-color: var(--c);
+  background-image:
+    radial-gradient(circle at 50% 50%, #e2bb68 0 2.4px, transparent 3px),
+    linear-gradient(90deg, transparent 0 13%, #dcb463 13% 14.5%, transparent 14.5% 17%, #dcb463 17% 18.5%, transparent 18.5% 81.5%, #dcb463 81.5% 83%, transparent 83% 85.5%, #dcb463 85.5% 87%, transparent 87%),
+    linear-gradient(#ffffff38, transparent 35%, transparent 60%, #0000007a),
+    linear-gradient(90deg, #00000066, transparent 8%, transparent 92%, #00000066),
+    url('assets/leather.svg');
+  background-size: auto, auto, auto, auto, 260px 260px;
+  background-blend-mode: normal, normal, normal, normal, overlay;
+  box-shadow: 0 1px 0 #1d10077a;
+}
+.small-book-green { --c: #2f4a33; width: 88%; }
+.small-book-red { --c: #7a2e22; width: 100%; }
+
+.photo-frame {
+  padding: 0;
+  margin-bottom: 0;
+  border: 30px solid transparent;
+  border-image: url('assets/gilt-frame.svg') 28 / 30px round;
+  background: none;
+  transform: none;
+  box-shadow: 8px 10px 16px #2b1a0c4d, 2px 3px 4px #2b1a0c40;
+  filter: none;
+}
+.photo-frame::before { display: none; }
+.photo-frame::after {
+  inset: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #3a24104d, inset 3px 4px 7px #3a241066;
+  background: linear-gradient(120deg, transparent 18%, #fffdf51f 22%, transparent 34%, transparent 62%, #fffdf512 66%, transparent 72%);
+}
+.photo-mat {
+  padding: 13px 13px 24px;
+  background: #efe5cd linear-gradient(135deg, #fffdf333, transparent 45%, #a68b5a1f);
+  box-shadow: none;
+}
+.photo-mat img { object-fit: cover; box-shadow: 0 0 0 1px #6b5434aa, inset 0 0 4px #0003; }
+.stained-glass { transform: none; filter: drop-shadow(5px 6px 5px #2e1d0e40) drop-shadow(0 0 16px #f2b75a3d); }
+
+/* ---------- In-between widths ---------- */
+@media (min-width: 768px) and (max-width: 1100px) {
+  #bookshelf.books { padding: 0 24px 0 104px; }
+  .keepsake-objects { padding: 0 40px 0 190px; gap: 12px; height: 228px; }
+  .trailing-plant { width: 220px; top: calc(100% - 184px); left: -14px; }
+  .globe-on-books { width: 100px; }
+  .photo-frame { flex-basis: 222px; height: 206px; border-width: 24px; border-image-width: 24px; }
+  .stained-glass { width: 140px; height: 176px; }
+}
+
+/* ---------- Phones: horizontal volumes keep their existing layout ---------- */
+@media (max-width: 767px) {
+  .globe-on-books { display: none; }
+  .photo-frame { border-width: 16px; border-image-width: 16px; }
+  .photo-mat { padding: 6px 6px 11px; }
+  .shelf { height: 28px; }
+  .shelf-bracket { width: 44px; height: 57px; left: 28px; }
+  .shelf-bracket.bracket-right { right: 28px; }
+  #bookshelf .book-spine { box-shadow: 0 4px 4px #24150a66, inset 0 2px 1px #ffffff26, inset 0 -3px 4px #0005; }
+  #bookshelf .book-spine::before, #bookshelf .book-spine::after { border-color: #dcb46399; opacity: .8; }
+  #bookshelf .spine-ornament { display: none; }
+  #bookshelf .spine-symbol { width: 34px; }
+}

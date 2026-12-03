@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="140" viewBox="0 0 110 140">
+<!-- Small brass armillary sphere on a turned foot. -->
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d88c"/><stop offset=".35" stop-color="#b8883a"/><stop offset=".6" stop-color="#7a5520"/><stop offset=".8" stop-color="#d6ad5c"/><stop offset="1" stop-color="#6b4818"/></linearGradient>
+<radialGradient id="ball" cx=".35" cy=".3"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#c0903e"/><stop offset="1" stop-color="#5c3d12"/></radialGradient>
+<filter id="m" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur in="SourceAlpha" stdDeviation=".6" result="b"/>
+<feSpecularLighting in="b" surfaceScale="2" specularConstant="1" specularExponent="24" lighting-color="#fff5d6" result="s"><feDistantLight azimuth="225" elevation="45"/></feSpecularLighting>
+<feComposite in="s" in2="SourceAlpha" operator="in" result="si"/><feComposite in="SourceGraphic" in2="si" operator="arithmetic" k2="1" k3=".8"/></filter>
+</defs>
+<g filter="url(#m)">
+<path d="M28 136h54c0-5-6-9-14-10H42c-8 1-14 5-14 10Z" fill="url(#b)"/>
+<path d="M50 126h10l-1.5-12c4-2 4-7 0-9l1-12H50.5l1 12c-4 2-4 7 0 9Z" fill="url(#b)"/>
+<path d="M17 56a38 38 0 0 0 76 0" fill="none" stroke="url(#b)" stroke-width="5"/>
+<g fill="none" stroke="url(#b)">
+<circle cx="55" cy="54" r="34" stroke-width="3.2"/>
+<ellipse cx="55" cy="54" rx="34" ry="10" stroke-width="2.6"/>
+<ellipse cx="55" cy="54" rx="34" ry="9" transform="rotate(-24 55 54)" stroke-width="4.5"/>
+<ellipse cx="55" cy="54" rx="11" ry="34" stroke-width="2.4"/>
+<path d="M40 14 70 94" stroke-width="2"/>
+</g>
+<circle cx="55" cy="54" r="6" fill="url(#ball)"/>
+<circle cx="40" cy="14" r="2.6" fill="url(#ball)"/>
+</g>
+<path d="M27 27q20-12 46-9" fill="none" stroke="#fff3c4" stroke-width="1.1" opacity=".45" stroke-linecap="round"/>
+</svg>
